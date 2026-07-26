@@ -1,0 +1,377 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f1ea;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  background-color: #1f2933;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #d4a373;
+  text-decoration: underline;
+}
+
+/* General Sections */
+section {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+section h2 {
+  border-bottom: 2px solid #f4f1ea;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #1f2933;
+  color: white;
+}
+
+.hero h1 {
+  color: white;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #f4f1ea;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto 0;
+  border-radius: 10px;
+}
+
+/* Buttons */
+button {
+  background-color: darkblue;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+button:hover {
+  background-color: navy;
+  transform: scale(1.05);
+}
+
+.cta-button {
+  display: block;
+  width: fit-content;
+  background-color: #1f2933;
+  color: white;
+  padding: 12px 24px;
+  margin: 15px auto;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+/* Services */
+#services {
+  text-align: center;
+}
+
+.services-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background-color: #f4f1ea;
+  padding: 25px;
+  flex: 1;
+  min-width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.service-card h3 {
+  color: #1f2933;
+  font-size: 22px;
+  margin-top: 0;
+}
+
+.service-card strong {
+  color: #1f2933;
+  font-size: 18px;
+}
+
+/* About Section */
+#about {
+  text-align: center;
+}
+
+#about p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Why Choose Us */
+#why-us {
+  text-align: center;
+}
+
+.why-us-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.why-us-card {
+  background-color: #f4f1ea;
+  padding: 20px;
+  flex: 1;
+  min-width: 200px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.why-us-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Gallery */
+#gallery {
+  text-align: center;
+}
+
+#gallery h2 {
+  color: #1f2933;
+  margin-bottom: 25px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact */
+#contact {
+  text-align: center;
+}
+
+#contact p {
+  line-height: 1.6;
+}
+
+#contact a {
+  display: inline-block;
+  background-color: #1f2933;
+  color: white;
+  padding: 12px 20px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+#contact a:hover {
+  transform: scale(1.05);
+  background-color: #333;
+}
+
+/* Booking Form */
+#booking {
+  text-align: center;
+}
+
+#booking h2 {
+  color: #1f2933;
+  margin-bottom: 25px;
+}
+
+#booking form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#booking label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input {
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid gray;
+  border-radius: 5px;
+  width: 250px;
+}
+
+form input {
+  display: block;
+  margin-bottom: 15px;
+}
+
+input:focus {
+  outline: none;
+  border: 2px solid #1f2933;
+}
+
+select {
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 5px 0 15px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  width: 250px;
+  max-width: 100%;
+  font-size: 16px;
+}
+
+textarea {
+  display: block;
+  width: 250px;
+  max-width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+/* Success Message */
+#success-message {
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Latest Appointment */
+#latest-appointment {
+  background-color: #f4f1ea;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#latest-appointment h3 {
+  color: #1f2933;
+  margin-top: 0;
+}
+
+#appointment-details {
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  color: white;
+  background-color: #1f2933;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+  section {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px;
+  }
+
+  input {
+    width: 90%;
+  }
+
+  .services-container,
+  .why-us-container {
+    flex-direction: column;
+  }
+
+  .service-card,
+  .why-us-card {
+    min-width: unset;
+  }
+
+  .hero img {
+    width: 100%;
+  }
+
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+}

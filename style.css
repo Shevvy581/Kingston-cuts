@@ -4,7 +4,11 @@ html {
 
 body {
   background-color: #f4f1ea;
-  font-family: Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
 }
 
 /* Navigation */
@@ -191,7 +195,7 @@ button:hover {
 
 .gallery-container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -261,11 +265,13 @@ form {
 }
 
 input {
+  box-sizing: border-box;
   padding: 10px;
   margin: 5px 0;
   border: 1px solid gray;
   border-radius: 5px;
   width: 250px;
+  max-width: 100%;
 }
 
 form input {
@@ -340,7 +346,27 @@ footer p {
   margin: 0;
   font-size: 14px;
 }
+/* Testimonials */
 
+#testimonials {
+    text-align: center;
+}
+
+.reviews-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.review-card {
+   background-color: #f4f1ea;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 200px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
 /* Mobile Design */
 @media (max-width: 600px) {
   section {

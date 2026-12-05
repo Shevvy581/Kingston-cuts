@@ -31,7 +31,13 @@ const selectedDate = new Date(date + "T00:00:00");
 const today = new Date();
 
 today.setHours(0, 0, 0, 0);
+const day = selectedDate.getDay();
+if (day === 0 && (time < "10:00" || time > "16:00")) {
+  successMessage.textContent =
+    "Sunday appointments must be between 10:00 AM and 4:00 PM.";
 
+  return;
+}
 if (selectedDate < today) {
   successMessage.textContent =
     "Please select today or a future date.";

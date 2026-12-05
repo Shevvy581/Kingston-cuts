@@ -5,14 +5,19 @@ const latestAppointment = document.querySelector("#latest-appointment");
 
 form.addEventListener("submit", function(event) {
   event.preventDefault();
+   const time = document.querySelector("#time").value;
+if (time < "09:00" || time > "19:00") {
+  successMessage.textContent =
+    "Please select a time between 9:00 AM and 7:00 PM.";
 
+  return;
+}
   const name = document.querySelector("#name").value;
 
   const service = document.querySelector("#service");
   const serviceName = service.options[service.selectedIndex].text;
 
   const date = document.querySelector("#date").value;
-  const time = document.querySelector("#time").value;
 
   const formattedDate = new Date(date + "T00:00:00").toLocaleDateString(
     "en-US",
@@ -22,7 +27,17 @@ form.addEventListener("submit", function(event) {
       year: "numeric"
     }
   );
+const selectedDate = new Date(date + "T00:00:00");
+const today = new Date();
 
+today.setHours(0, 0, 0, 0);
+
+if (selectedDate < today) {
+  successMessage.textContent =
+    "Please select today or a future date.";
+
+  return;
+}
   const formattedTime = new Date(
     "1970-01-01T" + time
   ).toLocaleTimeString(
@@ -36,7 +51,7 @@ form.addEventListener("submit", function(event) {
   successMessage.textContent =
     "Thanks, " + name + "! Your request for " + serviceName +
     " on " + formattedDate + " at " + formattedTime +
-    " has been submitted successfully!";
+    " has been saved as a booking request!";
 
   localStorage.setItem("appointmentName", name);
   localStorage.setItem("appointmentService", serviceName);

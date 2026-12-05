@@ -4,19 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <title>Kingston Cuts</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-  <nav>
+<nav>
     <a href="#about">About</a>
     <a href="#services">Services</a>
+    <a href="#gallery">Our Work</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#booking">Book Now</a>
     <a href="#contact">Contact</a>
-  </nav>
+</nav>
 
   <!-- Hero Section -->
   <header class="hero">
@@ -140,8 +145,22 @@
 
   <!-- Contact Section -->
   <section id="contact">
-    <h2>Contact Us</h2>
+<h2>Contact & Location</h2>
 
+<p>Come and experience the Kingston Cuts difference.</p>
+
+<p>
+    Address: YOUR REAL BUSINESS ADDRESS
+</p>
+
+<iframe
+    src="https://www.google.com/maps?q=YOUR+FULL+ADDRESS&output=embed"
+    width="100%"
+    height="300"
+    style="border:0;"
+    loading="lazy"
+    allowfullscreen>
+</iframe>
     <p>
       Ready for a fresh look? Get in touch with us today.
     </p>
@@ -160,7 +179,39 @@
       Call Us Now
     </a>
   </section>
+<section id="testimonials">
 
+    <h2>What Our Customers Say</h2>
+
+    <div class="reviews-container">
+
+        <div class="review-card">
+            <p>"Great service and excellent haircuts.
+            Definitely coming back!"</p>
+            <h3>- Customer 1</h3>
+        </div>
+
+        <div class="review-card">
+            <p>"Professional barbers and a great
+            atmosphere. Highly recommended!"</p>
+            <h3>- Customer 2</h3>
+        </div>
+
+        <div class="review-card">
+            <p>"Always leave looking fresh.
+            Best experience every time!"</p>
+            <h3>- Customer 3</h3>
+        </div>
+
+    </div>
+
+    <p>Follow us on Instagram:</p>
+
+    <a href="YOUR_INSTAGRAM_LINK" target="_blank">
+        Visit Our Instagram
+    </a>
+
+</section>
   <!-- Booking Section -->
   <section id="booking">
     <h2>Book an Appointment</h2>
@@ -232,10 +283,12 @@
       </label>
 
       <input
-        id="time"
-        name="time"
-        type="time"
-        required>
+       type="time" 
+    id="time" 
+    name="time"
+    min="09:00"
+    max="19:00"
+    required>
 
       <label for="message">
         Special Requests:
